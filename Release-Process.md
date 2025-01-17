@@ -4,6 +4,7 @@ From https://github.com/Boavizta/cloud-scanner/issues/624#issuecomment-252646964
 
 The current semi manual release process involves:
 
+* (optional) updating the dependencies to the latest version and check that test pass (`cargo update` `cargo run test`)
 * updating cloud scanner version in the cloud-scanner-cli cargo.toml https://github.com/Boavizta/cloud-scanner/blob/main/cloud-scanner-cli/Cargo.toml
 * updating the version in cloud-scanner-lambda cargo.toml: https://github.com/Boavizta/cloud-scanner/blob/main/cloud-scanner-lambda/Cargo.toml
 * updating the tag of the image in docker-compose (using the not-yet-published version that we declared just above)
