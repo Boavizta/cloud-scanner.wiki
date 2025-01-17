@@ -13,4 +13,5 @@ The current semi manual release process involves:
 * create a github relase vX.Y.Z (i.e. in practice, this will tag the main branch with the tag 'vX.Y.Z` when the release is published), I generally tick the option to create a related discution in github https://github.com/Boavizta/cloud-scanner/discussions
 publish the release (which triggers the tagging, and consequently the build / publish of docker image in CI).
 Sometimes, if I fear a breaking change, I publish an -alpha or -beta release (like https://github.com/Boavizta/cloud-scanner/releases/tag/v2.0.0-alpha) and mark it as a pre-release in github, but generally not.
+* Publish crate for CLI on crates.io (https://doc.rust-lang.org/cargo/reference/publishing.html)
 * Update the version in the Cargo.toml files with -SNAPSHOT suffix
