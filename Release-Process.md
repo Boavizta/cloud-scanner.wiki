@@ -15,3 +15,5 @@ publish the release (which triggers the tagging, and consequently the build / pu
 Sometimes, if I fear a breaking change, I publish an -alpha or -beta release (like https://github.com/Boavizta/cloud-scanner/releases/tag/v2.0.0-alpha) and mark it as a pre-release in github, but generally not.
 * Publish crate for CLI on crates.io (https://doc.rust-lang.org/cargo/reference/publishing.html)
 * Update the version in the Cargo.toml files with -SNAPSHOT suffix
+* Add the following to CHANGES  `## Unreleased _This paragraph may describe WIP/unreleased features. They are merged to main branch but not tagged._` and push to main
+* Edit the [milestones](https://github.com/Boavizta/cloud-scanner/milestones): close the one for the version just released then create one for the new version
